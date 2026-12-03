@@ -36,8 +36,18 @@ Graduado em Ciência da Computação (Universidade Anhembi Morumbi) e desenvolve
   <img align="center" alt="Git" height="32" width="42" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" />
 </p>
 
-- **Fluxo de Engenharia & IA:** Claude, Claude Code, Gemini, GPT e Codex integrados ao ciclo de desenvolvimento, refatoração e validação.
-- **Em Estudo / Exploração:** Node.js e Salesforce.
+**Fluxo de Engenharia & IA**
+<p>
+  <img align="center" alt="Claude / Claude Code" title="Claude & Claude Code" height="32" width="42" src="https://cdn.simpleicons.org/claude/D97757" />
+  <img align="center" alt="Google Gemini" title="Google Gemini" height="32" width="42" src="https://cdn.simpleicons.org/googlegemini/8E75B2" />
+  <img align="center" alt="GPT / Codex" title="GPT & Codex" height="28" src="https://img.shields.io/badge/GPT%20%2F%20Codex-412991?style=flat-square" />
+</p>
+
+**Em Estudo / Exploração**
+<p>
+  <img align="center" alt="Node.js" title="Node.js" height="32" width="42" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" />
+  <img align="center" alt="Salesforce" title="Salesforce" height="32" width="42" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/salesforce/salesforce-original.svg" />
+</p>
 
 ---
 
