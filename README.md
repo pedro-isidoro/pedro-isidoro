@@ -8,8 +8,8 @@ Graduado em Ciência da Computação (Universidade Anhembi Morumbi) e desenvolve
 
 ### 🌐 Links & Contato
 
-- **Portfólio:** [pedro-isidoros-portfolio.vercel.app](https://pedro-isidoros-portfolio.vercel.app)
-- **E-mail:** [pedro.isidoro26@yahoo.com.br](mailto:pedro.isidoro26@yahoo.com.br)
+- **Portfólio:** <a href="https://portfolio-2026-lime-rho.vercel.app" target="_blank" rel="noopener noreferrer">portfolio-2026-lime-rho.vercel.app</a>
+- **E-mail:** <a href="mailto:pedro.isidoro26@yahoo.com.br" target="_blank" rel="noopener noreferrer">pedro.isidoro26@yahoo.com.br</a>
 
 ---
 
