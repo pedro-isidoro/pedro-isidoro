@@ -2,7 +2,7 @@
 
 **Desenvolvedor Front-end** | JavaScript • TypeScript • React • C# / .NET
 
-Estudante de Ciência da Computação (Universidade Anhembi Morumbi) e desenvolvedor focado em construir aplicações web responsivas, acessíveis e bem estruturadas — desde interfaces componentizadas até arquiteturas em monorepo e integração com APIs REST.
+Graduado em Ciência da Computação (Universidade Anhembi Morumbi) e desenvolvedor focado em construir aplicações web responsivas, acessíveis e bem estruturadas — desde interfaces componentizadas até arquiteturas em monorepo e integração com APIs REST.
 
 ---
 
